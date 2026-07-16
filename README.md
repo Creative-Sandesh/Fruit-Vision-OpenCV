@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <b>Computer Vision workflow for fruit image analysis using OpenCV and Python.</b>
+  <b>Computer vision workflow for fruit image analysis using OpenCV and Python.</b>
 </p>
 
 <p align="center">
@@ -19,65 +19,60 @@
 
 ## 📌 Overview
 
-**FreshTrack Fruit Vision** is an educational computer vision project developed as part of the **Week 10 AI Fellowship Assignment**.
-
-The project demonstrates fundamental image-processing and computer vision techniques through fruit image analysis, including segmentation, enhancement, feature extraction, and object detection.
+FreshTrack Fruit Vision is an educational computer vision project developed for the Week 10 AI Fellowship assignment. It demonstrates practical image-processing techniques on fruit images, including segmentation, enhancement, feature extraction, and object detection.
 
 ### Key Objectives
 
-* Perform fruit segmentation using color spaces
-* Enhance image quality using histogram techniques
-* Apply morphological operations for mask refinement
-* Detect edges, corners, and circular objects
-* Extract fruit regions from mixed-fruit scenes
-* Build an end-to-end image-processing pipeline
+- Perform fruit segmentation using color-based techniques
+- Improve image quality with histogram and contrast methods
+- Refine masks with morphological operations
+- Detect edges, corners, and circular objects
+- Extract fruit regions from mixed-fruit scenes
+- Build an end-to-end image-processing pipeline
 
 ---
 
-## ✨ Features
+## ✨ What the Project Covers
 
 ### 🎨 Color Space & Segmentation
 
-* RGB and HSV color space transformations
-* Color-based fruit masking
-* Thresholding techniques
-* Brightness enhancement
+- RGB and HSV color-space transformations
+- Color-based fruit masking
+- Thresholding and brightness adjustment
 
 ### 📊 Histograms & Filtering
 
-* Histogram analysis
-* Histogram Equalization
-* CLAHE enhancement
-* Gaussian filtering
-* Median filtering
-* Bilateral filtering
+- Histogram analysis
+- Histogram Equalization
+- CLAHE enhancement
+- Gaussian, median, and bilateral filtering
 
 ### 🔍 Morphological Processing
 
-* Erosion and Dilation
-* Opening and Closing
-* Morphological gradient
-* Mask refinement and cleanup
+- Erosion and dilation
+- Opening and closing
+- Morphological gradient
+- Mask cleanup and refinement
 
 ### 🎯 Shape & Feature Detection
 
-* Canny Edge Detection
-* Harris Corner Detection
-* Hough Circle Detection
-* Fruit ROI extraction
+- Canny edge detection
+- Harris corner detection
+- Hough circle detection
+- Fruit ROI extraction
 
 ---
 
 ## 🛠 Tech Stack
 
-| Technology       | Purpose                              |
-| ---------------- | ------------------------------------ |
-| Python           | Core programming language            |
-| OpenCV           | Computer vision and image processing |
-| NumPy            | Numerical computations               |
-| Matplotlib       | Data visualization                   |
-| Pandas           | Data handling                        |
-| Jupyter Notebook | Interactive experimentation          |
+| Technology | Purpose |
+| --- | --- |
+| Python | Core programming language |
+| OpenCV | Image processing and computer vision |
+| NumPy | Numerical computations |
+| Matplotlib | Visualization |
+| Pandas | Data handling |
+| Jupyter Notebook | Interactive experimentation |
 
 ---
 
@@ -85,60 +80,24 @@ The project demonstrates fundamental image-processing and computer vision techni
 
 ```text
 FreshTrack-Fruit-Vision/
-│
 ├── imgAssignment.ipynb
 ├── imageProcessingLearning.ipynb
-│
 ├── banana.jpg
 ├── green_apple.jpg
 ├── orange.jpg
 ├── strawberry.jpg
 ├── mixed_fruit_bowl.jpeg
-│
 ├── fruit_pipeline_output.jpg
 ├── final_pipeline_output.jpg
-│
-├── 99/
-│   └── Additional fruit datasets
-│
-├── README.md
-└── requirements.txt
+└── README.md
 ```
 
 ---
 
 ## ⚙️ Installation
 
-### Clone the Repository
-
-```bash
-git clone https://github.com/yourusername/FreshTrack-Fruit-Vision.git
-cd FreshTrack-Fruit-Vision
-```
-
-### Create Virtual Environment
-
-#### Windows
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
-
-#### Linux/macOS
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-### Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-Or manually:
+1. Create and activate a Python virtual environment using your preferred method.
+2. Install the required packages:
 
 ```bash
 pip install opencv-python numpy matplotlib pandas jupyter nbformat ipykernel
@@ -148,42 +107,29 @@ pip install opencv-python numpy matplotlib pandas jupyter nbformat ipykernel
 
 ## 🚀 Running the Project
 
-Launch Jupyter Notebook:
+Launch Jupyter Notebook from the project folder:
 
 ```bash
 jupyter notebook
 ```
 
-Open the notebook:
-
-```text
-imgAssignment.ipynb
-```
-
-to explore the complete workflow and generated outputs.
+Then open the notebook named imgAssignment.ipynb to explore the full workflow and generated outputs.
 
 ---
 
 ## 📸 Sample Outputs
 
-The project generates visual outputs such as:
+The notebook produces visual results such as:
 
-* Fruit segmentation masks
-* Enhanced images
-* Edge and feature detection results
-* ROI extraction from mixed fruit scenes
+- Fruit segmentation masks
+- Enhanced images
+- Edge and feature detection results
+- ROI extraction from mixed-fruit scenes
 
 Example output files:
 
-* `fruit_pipeline_output.jpg`
-* `final_pipeline_output.jpg`
-
-```markdown
-<p align="center">
-  <img src="fruit_pipeline_output.jpg" width="45%">
-  <img src="final_pipeline_output.jpg" width="45%">
-</p>
-```
+- fruit_pipeline_output.jpg
+- final_pipeline_output.jpg
 
 ---
 
@@ -191,40 +137,33 @@ Example output files:
 
 This project demonstrates practical applications of:
 
-* Digital Image Processing
-* Color Space Transformations
-* Image Enhancement Techniques
-* Histogram Analysis
-* Noise Reduction Methods
-* Morphological Operations
-* Feature Detection Algorithms
-* Object Segmentation
-* Computer Vision Pipelines
+- Digital image processing
+- Color-space transformations
+- Image enhancement techniques
+- Histogram analysis
+- Noise reduction methods
+- Morphological operations
+- Feature detection algorithms
+- Object segmentation
+- Computer vision pipelines
 
 ---
 
-## 🔮 Future Improvements
+## 🔮 Possible Improvements
 
-Possible extensions include:
+Future extensions could include:
 
-* Deep Learning-based fruit classification
-* Real-time fruit detection using YOLO
-* Fruit counting and tracking
-* Fruit quality assessment and grading
-* Web application deployment
-* Integration with CNN models
+- Deep learning-based fruit classification
+- Real-time fruit detection with YOLO
+- Fruit counting and tracking
+- Fruit quality assessment and grading
+- A simple web-based demo
 
 ---
 
 ## 📖 Educational Purpose
 
-This repository is intended for educational and learning purposes. It demonstrates core computer vision concepts and practical OpenCV workflows rather than a production-ready fruit recognition system.
-
----
-
-## 🎓 Acknowledgements
-
-Developed as part of the **AI Fellowship – Week 10 Assignment** to explore practical applications of image processing and computer vision using OpenCV.
+This repository is intended for learning and demonstration. It highlights core computer vision concepts and practical OpenCV workflows rather than serving as a production-ready fruit recognition system.
 
 ---
 
